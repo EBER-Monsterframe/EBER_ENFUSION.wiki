@@ -1,3 +1,12 @@
+_/*_
+
+_Autor:		[EBER] Monsterframe_
+
+_Beschreibung:	Erste Worte zum WorldEditor_
+
+_*/_
+
+
 Auch hier findet sich der Ursprung des Werkzeuges in den Arma3Tools. Der WorldEditor ist, abstrakt beschrieben, ein wilder Mix aus TerrainBuilder, 3denEditor und ObjectBuilder.
 <img width="1100" height="330" alt="image" src="https://github.com/user-attachments/assets/d010458b-2b19-4ded-ac4b-a6afdfdd0263" />
 
