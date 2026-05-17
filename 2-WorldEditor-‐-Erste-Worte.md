@@ -6,3 +6,11 @@ In Bezug auf Missions/ Szenarioerstellung ist der WorldEditor also das Herzstüc
 Von Skybox bis KI-Logitäten ist hier alles beeinflussbar.
 
 Zusammengefasst ist es also erst ein TerrainBuilder, dann ein 3denEditor auf Stoff und nebenbei dient alles noch als ObjectBuilder um Assets etc einzupflegen.
+
+Der WorldEditor ist am Anfang wie ein luftleerer Raum zu betrachten. 
+Nicht einmal  die Eigenschaften von Licht sind konfiguriert und müssen, mit allem Anderen,
+erst einmal importiert werden. 
+Alles kann importiert werden das dem Ruleset der Engine entspricht.
+Es gibt preFABS, welche online oder über den Workshop, verfügbar sind. Da es sich hier
+um das Verwenden von Arbeit anderer handelt ist immer auf deren readMe sowie, besonders,
+Lizensierung zu achten. 
